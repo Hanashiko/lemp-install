@@ -305,3 +305,7 @@ sudo netstat -tlnp | grep :80
 ## 📜 Ліцензія
 
 Цей проєкт ліцензовано під [MIT License](LICENSE).
+
+## 🔗 Пов'язані проєкти
+
+- [LAMP Installer](https://github.com/Hanashiko/lamp-install) — Apache замість Nginx
